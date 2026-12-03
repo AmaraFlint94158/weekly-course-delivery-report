@@ -1,0 +1,19 @@
+# weekly-course-delivery-report
+
+> Python service that schedules educator course delivery reports and renders them to PDF.
+
+## What this repository proves
+
+User outcome: A focused course deadline decision becomes a scheduled PDF report.
+Use case: scheduled edtech PDF reporting
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc"`
+
+Infrai capabilities used: pdf.generate, cron.create
+Runnable entry points: see README.md
+Verification sources: `test/test_report_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
